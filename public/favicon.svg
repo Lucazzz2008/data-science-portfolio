@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <radialGradient id="halo">
+      <stop stop-color="#7045A0"/>
+      <stop offset="1" stop-color="#43265F" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+  </defs>
+  <rect width="64" height="64" rx="13" fill="#0C0912"/>
+  <circle cx="32" cy="32" r="32" fill="url(#halo)"/>
+  <g stroke-linecap="round">
+    <path d="M12 32H52M32 12V52" stroke="#9745FF" stroke-width="10" filter="url(#glow)"/>
+    <path d="M12 32H52M32 12V52" stroke="#B18BE5" stroke-width="8"/>
+    <path d="M12 32H52M32 12V52" stroke="#E2C8FF" stroke-width="3"/>
+  </g>
+</svg>
